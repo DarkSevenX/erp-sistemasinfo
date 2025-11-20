@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ORD-2024-001",
+    "productName": "Mesa de Comedor Teca Clásica",
+    "productId": "PROD-001",
+    "quantity": 15,
+    "startDate": "2024-03-10",
+    "endDate": "2024-03-15",
+    "status": "in_progress",
+    "batchId": "BATCH-MCTC-001",
+    "waste": 2.5,
+    "cost": 2850000,
+    "shift": "Morning",
+    "plant": "Taller Principal"
+  },
+  {
+    "id": "ORD-2024-002",
+    "productName": "Silla de Comedor Teca Elegante",
+    "productId": "PROD-002",
+    "quantity": 50,
+    "startDate": "2024-03-12",
+    "endDate": "2024-03-14",
+    "status": "planned",
+    "batchId": "BATCH-STE-002",
+    "waste": 1.8,
+    "cost": 850000,
+    "shift": "Afternoon",
+    "plant": "Taller Principal"
+  },
+  {
+    "id": "ORD-2024-003",
+    "productName": "Sofá de Exterior Teca Resistente",
+    "productId": "PROD-004",
+    "quantity": 8,
+    "startDate": "2024-03-01",
+    "endDate": "2024-03-05",
+    "status": "completed",
+    "batchId": "BATCH-SET-003",
+    "waste": 1.2,
+    "cost": 4850000,
+    "shift": "Night",
+    "plant": "Taller de Exterior"
+  },
+  {
+    "id": "ORD-2024-004",
+    "productName": "Cama Teca King Size",
+    "productId": "PROD-008",
+    "quantity": 4,
+    "startDate": "2024-03-08",
+    "endDate": "2024-03-12",
+    "status": "in_progress",
+    "batchId": "BATCH-CTKS-004",
+    "waste": 3.1,
+    "cost": 4850000,
+    "shift": "Morning",
+    "plant": "Taller Principal"
+  },
+  {
+    "id": "ORD-2024-005",
+    "productName": "Escritorio Teca Ejecutivo",
+    "productId": "PROD-010",
+    "quantity": 12,
+    "startDate": "2024-03-15",
+    "endDate": "2024-03-20",
+    "status": "planned",
+    "batchId": "BATCH-ETE-005",
+    "waste": 2.8,
+    "cost": 2850000,
+    "shift": "Afternoon",
+    "plant": "Taller de Oficina"
+  }
+]

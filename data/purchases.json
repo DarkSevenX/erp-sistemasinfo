@@ -1,0 +1,50 @@
+[
+  {
+    "id": "PO-2024-001",
+    "supplier": "Teca Colombia S.A.S.",
+    "supplierEmail": "pedro.ruiz@tecacolombia.com",
+    "date": "2024-03-14",
+    "expectedDate": "2024-03-20",
+    "total": 85000000,
+    "status": "ordered",
+    "items": [
+      { "productId": "PROD-001", "productName": "Madera de Teca para Mesas", "quantity": 500, "price": 85000 }
+    ]
+  },
+  {
+    "id": "PO-2024-002",
+    "supplier": "Maderas del Caribe Ltda.",
+    "supplierEmail": "maria.castro@maderascaribe.com",
+    "date": "2024-03-01",
+    "expectedDate": "2024-03-05",
+    "total": 45000000,
+    "status": "received",
+    "items": [
+      { "productId": "PROD-003", "productName": "Madera de Teca Premium", "quantity": 300, "price": 150000 }
+    ]
+  },
+  {
+    "id": "PO-2024-003",
+    "supplier": "Herramientas Industriales S.A.",
+    "supplierEmail": "luis.montoya@hisa.com.co",
+    "date": "2024-03-10",
+    "expectedDate": "2024-03-15",
+    "total": 12000000,
+    "status": "received",
+    "items": [
+      { "productId": "PROD-010", "productName": "Herramientas de Carpintería", "quantity": 50, "price": 240000 }
+    ]
+  },
+  {
+    "id": "PO-2024-004",
+    "supplier": "Químicos y Acabados S.A.S.",
+    "supplierEmail": "beatriz.zapata@quimicosyacabados.com",
+    "date": "2024-03-08",
+    "expectedDate": "2024-03-12",
+    "total": 8500000,
+    "status": "ordered",
+    "items": [
+      { "productId": "PROD-011", "productName": "Barniz y Acabados Teca", "quantity": 200, "price": 42500 }
+    ]
+  }
+]

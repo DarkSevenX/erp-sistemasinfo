@@ -1,0 +1,26 @@
+[
+  {
+    "id": "SHP-2024-001",
+    "orderId": "SO-2024-002",
+    "customer": "Innovative Systems",
+    "destination": "123 Tech Park, Silicon Valley, CA",
+    "carrier": "FedEx",
+    "trackingNumber": "TRK-99887766",
+    "status": "in_transit",
+    "shipDate": "2024-03-11",
+    "deliveryDate": "2024-03-15",
+    "cost": 150.00
+  },
+  {
+    "id": "SHP-2024-002",
+    "orderId": "SO-2024-003",
+    "customer": "Alpha Manufacturing",
+    "destination": "456 Industrial Way, Austin, TX",
+    "carrier": "UPS",
+    "trackingNumber": "TRK-11223344",
+    "status": "delivered",
+    "shipDate": "2024-03-05",
+    "deliveryDate": "2024-03-07",
+    "cost": 85.50
+  }
+]

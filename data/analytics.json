@@ -1,0 +1,37 @@
+{
+  "costByProcess": [
+    { "process": "Corte de Teca", "cost": 4500000, "budget": 5000000 },
+    { "process": "Ensamblaje Manual", "cost": 3200000, "budget": 3000000 },
+    { "process": "Acabado y Barnizado", "cost": 2100000, "budget": 2000000 },
+    { "process": "Empaque y Envío", "cost": 1200000, "budget": 1500000 }
+  ],
+  "plantComparison": [
+    { "month": "Ene", "Taller Principal": 4000, "Taller de Exterior": 2400 },
+    { "month": "Feb", "Taller Principal": 3000, "Taller de Exterior": 1398 },
+    { "month": "Mar", "Taller Principal": 2000, "Taller de Exterior": 9800 },
+    { "month": "Abr", "Taller Principal": 2780, "Taller de Exterior": 3908 },
+    { "month": "May", "Taller Principal": 1890, "Taller de Exterior": 4800 },
+    { "month": "Jun", "Taller Principal": 2390, "Taller de Exterior": 3800 }
+  ],
+  "wasteByBatch": [
+    { "batch": "BATCH-MCTC-001", "waste": 12 },
+    { "batch": "BATCH-STE-002", "waste": 8 },
+    { "batch": "BATCH-SET-003", "waste": 15 },
+    { "batch": "BATCH-CTKS-004", "waste": 5 },
+    { "batch": "BATCH-ETE-005", "waste": 10 },
+    { "batch": "BATCH-MJTR-006", "waste": 7 }
+  ],
+  "performanceByShift": [
+    { "shift": "Mañana", "output": 1200, "target": 1000 },
+    { "shift": "Tarde", "output": 900, "target": 1000 },
+    { "shift": "Noche", "output": 600, "target": 800 }
+  ],
+  "monthlySales": [
+    { "name": "Ene", "total": 285000000 },
+    { "name": "Feb", "total": 295000000 },
+    { "name": "Mar", "total": 320000000 },
+    { "name": "Abr", "total": 310000000 },
+    { "name": "May", "total": 335000000 },
+    { "name": "Jun", "total": 345000000 }
+  ]
+}

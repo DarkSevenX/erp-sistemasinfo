@@ -1,0 +1,66 @@
+[
+  {
+    "id": "SO-2024-001",
+    "customer": "Hoteles Decameron Colombia",
+    "customerEmail": "andres.gomez@decameron.com.co",
+    "date": "2024-03-15",
+    "dueDate": "2024-04-15",
+    "total": 45000000,
+    "status": "pending",
+    "items": [
+      { "productId": "PROD-001", "productName": "Mesa de Comedor Teca Clásica", "quantity": 10, "price": 2850000 },
+      { "productId": "PROD-002", "productName": "Silla de Comedor Teca Elegante", "quantity": 40, "price": 850000 }
+    ]
+  },
+  {
+    "id": "SO-2024-002",
+    "customer": "Constructora Bolívar S.A.",
+    "customerEmail": "catalina.mejia@constructorabolivar.com",
+    "date": "2024-03-10",
+    "dueDate": "2024-03-20",
+    "total": 32000000,
+    "status": "shipped",
+    "items": [
+      { "productId": "PROD-007", "productName": "Cómoda Teca 6 Cajones", "quantity": 8, "price": 3200000 },
+      { "productId": "PROD-009", "productName": "Mesa de Noche Teca Minimalista", "quantity": 16, "price": 485000 }
+    ]
+  },
+  {
+    "id": "SO-2024-003",
+    "customer": "Restaurantes Crepes & Waffles",
+    "customerEmail": "ricardo.vargas@crepesywaffles.com",
+    "date": "2024-03-05",
+    "dueDate": "2024-03-05",
+    "total": 18000000,
+    "status": "paid",
+    "items": [
+      { "productId": "PROD-005", "productName": "Silla de Exterior Teca Apilable", "quantity": 25, "price": 650000 },
+      { "productId": "PROD-006", "productName": "Mesa de Jardín Teca Redonda", "quantity": 8, "price": 1250000 }
+    ]
+  },
+  {
+    "id": "SO-2024-004",
+    "customer": "Hotel Estelar Cartagena",
+    "customerEmail": "compras@hotelestar.com",
+    "date": "2024-03-18",
+    "dueDate": "2024-04-18",
+    "total": 28500000,
+    "status": "pending",
+    "items": [
+      { "productId": "PROD-004", "productName": "Sofá de Exterior Teca Resistente", "quantity": 6, "price": 4850000 }
+    ]
+  },
+  {
+    "id": "SO-2024-005",
+    "customer": "Constructora El Condor",
+    "customerEmail": "proyectos@constructoraelcondor.com",
+    "date": "2024-03-12",
+    "dueDate": "2024-04-12",
+    "total": 12500000,
+    "status": "shipped",
+    "items": [
+      { "productId": "PROD-008", "productName": "Cama Teca King Size", "quantity": 2, "price": 4850000 },
+      { "productId": "PROD-009", "productName": "Mesa de Noche Teca Minimalista", "quantity": 6, "price": 485000 }
+    ]
+  }
+]

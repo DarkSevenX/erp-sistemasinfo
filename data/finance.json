@@ -1,0 +1,65 @@
+{
+  "invoices": [
+    {
+      "id": "INV-2024-001",
+      "type": "income",
+      "relatedId": "SO-2024-001",
+      "customer": "Hoteles Decameron Colombia",
+      "date": "2024-03-15",
+      "dueDate": "2024-04-15",
+      "amount": 45000000,
+      "status": "pending",
+      "paidDate": null
+    },
+    {
+      "id": "INV-2024-002",
+      "type": "expense",
+      "relatedId": "PO-2024-001",
+      "customer": "Teca Colombia S.A.S.",
+      "date": "2024-03-14",
+      "dueDate": "2024-04-14",
+      "amount": 85000000,
+      "status": "pending",
+      "paidDate": null
+    },
+    {
+      "id": "INV-2024-003",
+      "type": "income",
+      "relatedId": "SO-2024-003",
+      "customer": "Restaurantes Crepes & Waffles",
+      "date": "2024-03-05",
+      "dueDate": "2024-03-05",
+      "amount": 18000000,
+      "status": "paid",
+      "paidDate": "2024-03-06"
+    },
+    {
+      "id": "INV-2024-004",
+      "type": "expense",
+      "relatedId": "PO-2024-002",
+      "customer": "Maderas del Caribe Ltda.",
+      "date": "2024-03-12",
+      "dueDate": "2024-04-12",
+      "amount": 45000000,
+      "status": "paid",
+      "paidDate": "2024-03-15"
+    },
+    {
+      "id": "INV-2024-005",
+      "type": "income",
+      "relatedId": "SO-2024-002",
+      "customer": "Constructora Bolívar S.A.",
+      "date": "2024-03-10",
+      "dueDate": "2024-03-20",
+      "amount": 32000000,
+      "status": "shipped",
+      "paidDate": null
+    }
+  ],
+  "accounts": [
+    { "id": "ACC-001", "name": "Cuenta Bancaria Principal", "type": "asset", "balance": 285000000 },
+    { "id": "ACC-002", "name": "Caja Menor", "type": "asset", "balance": 2500000 },
+    { "id": "ACC-003", "name": "Cuentas por Pagar", "type": "liability", "balance": 85000000 },
+    { "id": "ACC-004", "name": "Cuentas por Cobrar", "type": "asset", "balance": 95000000 }
+  ]
+}

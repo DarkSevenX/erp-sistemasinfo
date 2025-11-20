@@ -1,0 +1,122 @@
+[
+  {
+    "id": "PROD-001",
+    "name": "Mesa de Comedor Teca Clásica",
+    "sku": "MTC-2024-001",
+    "category": "Muebles de Comedor",
+    "stock": 25,
+    "minStock": 8,
+    "price": 2850000,
+    "unit": "Pieza",
+    "supplier": "Teca Colombia S.A.S.",
+    "status": "active"
+  },
+  {
+    "id": "PROD-002",
+    "name": "Silla de Comedor Teca Elegante",
+    "sku": "STE-2024-002",
+    "category": "Muebles de Comedor",
+    "stock": 120,
+    "minStock": 40,
+    "price": 850000,
+    "unit": "Pieza",
+    "supplier": "Teca Colombia S.A.S.",
+    "status": "active"
+  },
+  {
+    "id": "PROD-003",
+    "name": "Mesa de Centro Teca Moderna",
+    "sku": "MCTM-2024-003",
+    "category": "Muebles de Sala",
+    "stock": 18,
+    "minStock": 6,
+    "price": 1650000,
+    "unit": "Pieza",
+    "supplier": "Maderas del Caribe Ltda.",
+    "status": "low_stock"
+  },
+  {
+    "id": "PROD-004",
+    "name": "Sofá de Exterior Teca Resistente",
+    "sku": "SET-2024-004",
+    "category": "Muebles de Exterior",
+    "stock": 8,
+    "minStock": 5,
+    "price": 4850000,
+    "unit": "Pieza",
+    "supplier": "Teca Colombia S.A.S.",
+    "status": "low_stock"
+  },
+  {
+    "id": "PROD-005",
+    "name": "Silla de Exterior Teca Apilable",
+    "sku": "SEA-2024-005",
+    "category": "Muebles de Exterior",
+    "stock": 45,
+    "minStock": 15,
+    "price": 650000,
+    "unit": "Pieza",
+    "supplier": "Maderas del Caribe Ltda.",
+    "status": "active"
+  },
+  {
+    "id": "PROD-006",
+    "name": "Mesa de Jardín Teca Redonda",
+    "sku": "MJTR-2024-006",
+    "category": "Muebles de Exterior",
+    "stock": 0,
+    "minStock": 4,
+    "price": 1250000,
+    "unit": "Pieza",
+    "supplier": "Teca Colombia S.A.S.",
+    "status": "out_of_stock"
+  },
+  {
+    "id": "PROD-007",
+    "name": "Cómoda Teca 6 Cajones",
+    "sku": "CT6C-2024-007",
+    "category": "Muebles de Dormitorio",
+    "stock": 12,
+    "minStock": 4,
+    "price": 3200000,
+    "unit": "Pieza",
+    "supplier": "Maderas del Caribe Ltda.",
+    "status": "active"
+  },
+  {
+    "id": "PROD-008",
+    "name": "Cama Teca King Size",
+    "sku": "CTKS-2024-008",
+    "category": "Muebles de Dormitorio",
+    "stock": 6,
+    "minStock": 3,
+    "price": 4850000,
+    "unit": "Pieza",
+    "supplier": "Teca Colombia S.A.S.",
+    "status": "active"
+  },
+  {
+    "id": "PROD-009",
+    "name": "Mesa de Noche Teca Minimalista",
+    "sku": "MNTM-2024-009",
+    "category": "Muebles de Dormitorio",
+    "stock": 28,
+    "minStock": 10,
+    "price": 485000,
+    "unit": "Pieza",
+    "supplier": "Maderas del Caribe Ltda.",
+    "status": "active"
+  },
+  {
+    "id": "PROD-010",
+    "name": "Escritorio Teca Ejecutivo",
+    "sku": "ETE-2024-010",
+    "category": "Muebles de Oficina",
+    "stock": 15,
+    "minStock": 5,
+    "price": 2850000,
+    "unit": "Pieza",
+    "supplier": "Teca Colombia S.A.S.",
+    "status": "active"
+  }
+]

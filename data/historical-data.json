@@ -1,0 +1,84 @@
+{
+  "historicalSales": [
+    { "month": "Ene 2023", "sales": 185000000, "target": 200000000, "variation": -7.5, "orders": 45, "avgOrder": 4111111 },
+    { "month": "Feb 2023", "sales": 195000000, "target": 200000000, "variation": -2.5, "orders": 48, "avgOrder": 4062500 },
+    { "month": "Mar 2023", "sales": 175000000, "target": 200000000, "variation": -12.5, "orders": 42, "avgOrder": 4166667 },
+    { "month": "Abr 2023", "sales": 165000000, "target": 200000000, "variation": -17.5, "orders": 38, "avgOrder": 4342105 },
+    { "month": "May 2023", "sales": 155000000, "target": 200000000, "variation": -22.5, "orders": 35, "avgOrder": 4428571 },
+    { "month": "Jun 2023", "sales": 145000000, "target": 200000000, "variation": -27.5, "orders": 32, "avgOrder": 4531250 },
+    { "month": "Jul 2023", "sales": 225000000, "target": 210000000, "variation": 7.1, "orders": 52, "avgOrder": 4326923 },
+    { "month": "Ago 2023", "sales": 245000000, "target": 210000000, "variation": 16.7, "orders": 58, "avgOrder": 4224138 },
+    { "month": "Sep 2023", "sales": 265000000, "target": 220000000, "variation": 20.5, "orders": 62, "avgOrder": 4274194 },
+    { "month": "Oct 2023", "sales": 285000000, "target": 220000000, "variation": 29.5, "orders": 68, "avgOrder": 4191176 },
+    { "month": "Nov 2023", "sales": 295000000, "target": 230000000, "variation": 28.3, "orders": 72, "avgOrder": 4097222 },
+    { "month": "Dic 2023", "sales": 305000000, "target": 230000000, "variation": 32.6, "orders": 75, "avgOrder": 4066667 }
+  ],
+  "historicalCosts": [
+    { "month": "Ene 2023", "operational": 85000000, "materials": 65000000, "labor": 45000000, "overhead": 25000000, "total": 220000000 },
+    { "month": "Feb 2023", "operational": 88000000, "materials": 67000000, "labor": 46000000, "overhead": 26000000, "total": 227000000 },
+    { "month": "Mar 2023", "operational": 92000000, "materials": 70000000, "labor": 48000000, "overhead": 27000000, "total": 237000000 },
+    { "month": "Abr 2023", "operational": 95000000, "materials": 72000000, "labor": 49000000, "overhead": 28000000, "total": 244000000 },
+    { "month": "May 2023", "operational": 98000000, "materials": 74000000, "labor": 50000000, "overhead": 29000000, "total": 251000000 },
+    { "month": "Jun 2023", "operational": 102000000, "materials": 76000000, "labor": 52000000, "overhead": 30000000, "total": 260000000 },
+    { "month": "Jul 2023", "operational": 78000000, "materials": 58000000, "labor": 42000000, "overhead": 22000000, "total": 200000000 },
+    { "month": "Ago 2023", "operational": 76000000, "materials": 56000000, "labor": 41000000, "overhead": 21000000, "total": 194000000 },
+    { "month": "Sep 2023", "operational": 74000000, "materials": 54000000, "labor": 40000000, "overhead": 20000000, "total": 188000000 },
+    { "month": "Oct 2023", "operational": 72000000, "materials": 52000000, "labor": 39000000, "overhead": 19000000, "total": 182000000 },
+    { "month": "Nov 2023", "operational": 70000000, "materials": 50000000, "labor": 38000000, "overhead": 18000000, "total": 176000000 },
+    { "month": "Dic 2023", "operational": 68000000, "materials": 48000000, "labor": 37000000, "overhead": 17000000, "total": 170000000 }
+  ],
+  "historicalInventory": [
+    { "month": "Ene 2023", "rawMaterials": 850000000, "workInProgress": 320000000, "finishedGoods": 450000000, "total": 1620000000 },
+    { "month": "Feb 2023", "rawMaterials": 820000000, "workInProgress": 310000000, "finishedGoods": 480000000, "total": 1610000000 },
+    { "month": "Mar 2023", "rawMaterials": 790000000, "workInProgress": 290000000, "finishedGoods": 520000000, "total": 1600000000 },
+    { "month": "Abr 2023", "rawMaterials": 760000000, "workInProgress": 280000000, "finishedGoods": 550000000, "total": 1590000000 },
+    { "month": "May 2023", "rawMaterials": 730000000, "workInProgress": 260000000, "finishedGoods": 580000000, "total": 1570000000 },
+    { "month": "Jun 2023", "rawMaterials": 700000000, "workInProgress": 250000000, "finishedGoods": 600000000, "total": 1550000000 },
+    { "month": "Jul 2023", "rawMaterials": 720000000, "workInProgress": 270000000, "finishedGoods": 480000000, "total": 1470000000 },
+    { "month": "Ago 2023", "rawMaterials": 740000000, "workInProgress": 280000000, "finishedGoods": 460000000, "total": 1480000000 },
+    { "month": "Sep 2023", "rawMaterials": 760000000, "workInProgress": 290000000, "finishedGoods": 440000000, "total": 1490000000 },
+    { "month": "Oct 2023", "rawMaterials": 780000000, "workInProgress": 300000000, "finishedGoods": 420000000, "total": 1500000000 },
+    { "month": "Nov 2023", "rawMaterials": 800000000, "workInProgress": 310000000, "finishedGoods": 400000000, "total": 1510000000 },
+    { "month": "Dic 2023", "rawMaterials": 820000000, "workInProgress": 320000000, "finishedGoods": 380000000, "total": 1520000000 }
+  ],
+  "historicalProduction": [
+    { "month": "Ene 2023", "units": 450, "efficiency": 72, "waste": 15.2, "downtime": 48, "quality": 94.5 },
+    { "month": "Feb 2023", "units": 465, "efficiency": 74, "waste": 14.8, "downtime": 45, "quality": 95.1 },
+    { "month": "Mar 2023", "units": 420, "efficiency": 68, "waste": 16.5, "downtime": 52, "quality": 93.8 },
+    { "month": "Abr 2023", "units": 395, "efficiency": 65, "waste": 17.2, "downtime": 58, "quality": 92.9 },
+    { "month": "May 2023", "units": 375, "efficiency": 62, "waste": 18.1, "downtime": 62, "quality": 91.8 },
+    { "month": "Jun 2023", "units": 350, "efficiency": 58, "waste": 19.3, "downtime": 68, "quality": 90.2 },
+    { "month": "Jul 2023", "units": 520, "efficiency": 78, "waste": 12.8, "downtime": 35, "quality": 96.4 },
+    { "month": "Ago 2023", "units": 565, "efficiency": 82, "waste": 11.2, "downtime": 28, "quality": 97.1 },
+    { "month": "Sep 2023", "units": 610, "efficiency": 85, "waste": 10.5, "downtime": 22, "quality": 97.8 },
+    { "month": "Oct 2023", "units": 655, "efficiency": 88, "waste": 9.8, "downtime": 18, "quality": 98.2 },
+    { "month": "Nov 2023", "units": 675, "efficiency": 90, "waste": 9.2, "downtime": 15, "quality": 98.5 },
+    { "month": "Dic 2023", "units": 695, "efficiency": 92, "waste": 8.8, "downtime": 12, "quality": 98.8 }
+  ],
+  "costAnalysisByProcess": [
+    { "process": "Corte de Teca", "currentCost": 4500000, "previousCost": 6800000, "targetCost": 4200000, "variation": -33.8, "impact": "ALTO" },
+    { "process": "Ensamblaje Manual", "currentCost": 3200000, "previousCost": 5200000, "targetCost": 3000000, "variation": -38.5, "impact": "ALTO" },
+    { "process": "Acabado y Barnizado", "currentCost": 2100000, "previousCost": 3500000, "targetCost": 2000000, "variation": -40.0, "impact": "MEDIO" },
+    { "process": "Empaque y Envío", "currentCost": 1200000, "previousCost": 1800000, "targetCost": 1100000, "variation": -33.3, "impact": "BAJO" }
+  ],
+  "profitabilityAnalysis": [
+    { "month": "Ene 2023", "revenue": 185000000, "costs": 220000000, "profit": -35000000, "margin": -18.9, "breakEven": 85 },
+    { "month": "Feb 2023", "revenue": 195000000, "costs": 227000000, "profit": -32000000, "margin": -16.4, "breakEven": 86 },
+    { "month": "Mar 2023", "revenue": 175000000, "costs": 237000000, "profit": -62000000, "margin": -35.4, "breakEven": 74 },
+    { "month": "Abr 2023", "revenue": 165000000, "costs": 244000000, "profit": -79000000, "margin": -47.9, "breakEven": 68 },
+    { "month": "May 2023", "revenue": 155000000, "costs": 251000000, "profit": -96000000, "margin": -61.9, "breakEven": 62 },
+    { "month": "Jun 2023", "revenue": 145000000, "costs": 260000000, "profit": -115000000, "margin": -79.3, "breakEven": 56 },
+    { "month": "Jul 2023", "revenue": 225000000, "costs": 200000000, "profit": 25000000, "margin": 11.1, "breakEven": 112 },
+    { "month": "Ago 2023", "revenue": 245000000, "costs": 194000000, "profit": 51000000, "margin": 20.8, "breakEven": 126 },
+    { "month": "Sep 2023", "revenue": 265000000, "costs": 188000000, "profit": 77000000, "margin": 29.1, "breakEven": 141 },
+    { "month": "Oct 2023", "revenue": 285000000, "costs": 182000000, "profit": 103000000, "margin": 36.1, "breakEven": 157 },
+    { "month": "Nov 2023", "revenue": 295000000, "costs": 176000000, "profit": 119000000, "margin": 40.3, "breakEven": 168 },
+    { "month": "Dic 2023", "revenue": 305000000, "costs": 170000000, "profit": 135000000, "margin": 44.3, "breakEven": 179 }
+  ],
+  "keyPerformanceIndicators": {
+    "roi": { "current": 156, "target": 120, "previous": -45, "improvement": "Implementación ERP exitosa" },
+    "payback": { "current": 6.8, "target": 12, "previous": "No aplicable", "improvement": "Recuperación acelerada" },
+    "efficiency": { "current": 92, "target": 85, "previous": 65, "improvement": "Optimización de procesos" },
+    "costReduction": { "current": 35, "target": 20, "previous": 0, "improvement": "Reducción significativa" }
+  }
+}
